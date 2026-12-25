@@ -82,14 +82,8 @@ The following models are planned for comparison:
 - Interactive Streamlit dashboard
 - Final project documentation
 
-## Project Status
 
-🚧 In Progress
 
 ## Author
 
 Soumya Acharya
-
-## Disclaimer
-
-This repository is intended for educational and academic purposes. Findings and model performance will be documented after completing the analysis and experiments.
